@@ -1,1 +1,59 @@
-this is a documentation about beyroutPoly
+# BeyroutPoly – The Monopoly of Beirut
+
+**BeyroutPoly** is a customized Monopoly board game inspired by the vibrant, chaotic, and colorful spirit of Beirut.  
+Instead of traditional properties like *Boardwalk* or *Park Place*, the squares represent Beirut’s most iconic neighborhoods, landmarks, and hangout spots.  
+
+---
+
+## 🏙️ Properties / Streets
+- Hamra Street  
+- Mar Mikhael  
+- Gemmayzeh  
+- Achrafieh  
+- Verdun  
+- Corniche  
+- Raouché (Pigeon Rocks)  
+- Downtown Beirut  
+- Zaitunay Bay *(high-end)*  
+- ABC Mall *(high-end)*  
+
+---
+
+## ⚡ Utilities & 🚕 Stations
+- **Utilities**: Électricité du Liban, Beirut Water Supply  
+- **Stations**: Service taxis, minibuses, Beirut Airport  
+
+---
+
+## 🎲 Chance & Community Chest
+Renamed to fit Lebanese culture:  
+- **Wasta** (connections)  
+- **Mazboot** (just right)  
+
+Example cards:  
+- *"Power outage! Skip one turn."*  
+- *"A friend got you VIP club entry – move ahead 3 spaces."*  
+- *"Traffic jam in Jounieh, pay 50$ in fuel."*  
+
+---
+
+## 💵 Currency
+- Lebanese Lira notes (old & inflated versions)  
+- U.S. dollars (satirical economic twist)  
+
+---
+
+## 🏢 Houses & Hotels
+- Houses → **Apartment blocks**  
+- Hotels → **Luxury towers / Resorts**  
+
+---
+
+## 🎭 Overall Feel
+BeyroutPoly blends **satire and nostalgia**, capturing both:  
+- Beirut’s beauty → *sea views, nightlife, history*  
+- Beirut’s struggles → *traffic jams, electricity cuts, financial crisis*  
+
+---
+
+👉 **In short**: BeyroutPoly is Monopoly with a Lebanese twist – full of local flavor, humor, and the unique chaos that makes Beirut what it is.
